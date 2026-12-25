@@ -4,7 +4,7 @@ We design and build websites and online stores for manufacturers, brands and ser
 
 - Website: [gozlink.com](https://gozlink.com/en/)
 - Work you can open: [client sites and demos](https://gozlink.com/en/projects/)
-- Bilingual demo: [NOORA, Arabic and English](https://gozlink.com/demo/noora/)
+- Our own site in Arabic: [gozlink.com/ar](https://gozlink.com/ar/)
 
 ### Open resources
 
